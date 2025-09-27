@@ -163,5 +163,6 @@ class Program
         plane.SetComponents();
         plane.print();
         Console.WriteLine();
+        gfjkfjgklfjgklfjdkgjdfkjgfdfgkjdfhj
     }
 }
